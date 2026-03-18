@@ -1,0 +1,8 @@
+api_key: xxxxx
+site: datadoghq.com
+tags:
+  - datadog:true
+env: staging
+logs_enabled: true
+process_config:
+  enabled: true
